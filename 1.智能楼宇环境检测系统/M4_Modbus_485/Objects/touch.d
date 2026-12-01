@@ -1,0 +1,14 @@
+.\objects\touch.o: User\src\touch.c
+.\objects\touch.o: .\User\inc\touch.h
+.\objects\touch.o: .\Cmsis\Include\stm32f4xx.h
+.\objects\touch.o: .\Cmsis\Include\core_cm4.h
+.\objects\touch.o: D:\KEIL5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\touch.o: .\Cmsis\Include\core_cmInstr.h
+.\objects\touch.o: .\Cmsis\Include\core_cmFunc.h
+.\objects\touch.o: .\Cmsis\Include\core_cm4_simd.h
+.\objects\touch.o: .\Cmsis\Include\system_stm32f4xx.h
+.\objects\touch.o: .\User\inc\lcd.h
+.\objects\touch.o: .\User\inc\ili9341.h
+.\objects\touch.o: .\User\inc\time.h
+.\objects\touch.o: D:\KEIL5\ARM\ARMCC\Bin\..\include\string.h
+.\objects\touch.o: .\User\inc\usart.h

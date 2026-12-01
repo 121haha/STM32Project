@@ -1,0 +1,13 @@
+.\objects\time.o: User\src\time.c
+.\objects\time.o: .\User\inc\time.h
+.\objects\time.o: .\Cmsis\Include\stm32f4xx.h
+.\objects\time.o: .\Cmsis\Include\core_cm4.h
+.\objects\time.o: D:\KEIL5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\time.o: .\Cmsis\Include\core_cmInstr.h
+.\objects\time.o: .\Cmsis\Include\core_cmFunc.h
+.\objects\time.o: .\Cmsis\Include\core_cm4_simd.h
+.\objects\time.o: .\Cmsis\Include\system_stm32f4xx.h
+.\objects\time.o: .\User\inc\lcd.h
+.\objects\time.o: .\User\inc\ili9341.h
+.\objects\time.o: .\User\inc\485.h
+.\objects\time.o: .\User\inc\modbus.h

@@ -1,0 +1,12 @@
+.\objects\ili9341.o: User\src\ILI9341.c
+.\objects\ili9341.o: .\User\inc\ILI9341.h
+.\objects\ili9341.o: .\Cmsis\Include\stm32f4xx.h
+.\objects\ili9341.o: .\Cmsis\Include\core_cm4.h
+.\objects\ili9341.o: D:\KEIL5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\ili9341.o: .\Cmsis\Include\core_cmInstr.h
+.\objects\ili9341.o: .\Cmsis\Include\core_cmFunc.h
+.\objects\ili9341.o: .\Cmsis\Include\core_cm4_simd.h
+.\objects\ili9341.o: .\Cmsis\Include\system_stm32f4xx.h
+.\objects\ili9341.o: .\User\inc\time.h
+.\objects\ili9341.o: .\User\inc\lcd.h
+.\objects\ili9341.o: D:\KEIL5\ARM\ARMCC\Bin\..\include\stdio.h

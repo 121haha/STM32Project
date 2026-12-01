@@ -1,0 +1,42 @@
+*** Using Compiler 'V5.06 update 6 (build 750)', folder: 'D:\KEIL5\ARM\ARMCC\Bin'
+Build target 'Target 1'
+compiling finger.c...
+User\Src\finger.c(263): error:  #8: missing closing quote
+          printf("FINGER_ID_USED:%u\r
+User\Src\finger.c(264): error:  #8: missing closing quote
+  ", (unsigned int)id);
+User\Src\finger.c(265): error:  #18: expected a ")"
+          return 0x93;
+User\Src\finger.c(271): error:  #8: missing closing quote
+          printf("FINGER_PLACE_%u\r
+User\Src\finger.c(272): error:  #8: missing closing quote
+  ", (unsigned int)(sample + 1));
+User\Src\finger.c(273): error:  #18: expected a ")"
+          result = Finger_CaptureAndExtract(sample);
+User\Src\finger.c(276): error:  #8: missing closing quote
+              printf("FINGER_CAPTURE_ERROR:0x%02X\r
+User\Src\finger.c(277): error:  #8: missing closing quote
+  ", result);
+User\Src\finger.c(278): error:  #18: expected a ")"
+              return result;
+User\Src\finger.c(285): error:  #8: missing closing quote
+          printf("FINGER_ENROLL_OK:ID=%u\r
+User\Src\finger.c(286): error:  #8: missing closing quote
+  ", (unsigned int)id);
+User\Src\finger.c(287): error:  #18: expected a ")"
+      else
+User\Src\finger.c(287): error:  #65: expected a ";"
+      else
+User\Src\finger.c(288): error:  #8: missing closing quote
+          printf("FINGER_ENROLL_ERROR:0x%02X\r
+User\Src\finger.c(289): error:  #8: missing closing quote
+  ", result);
+User\Src\finger.c(290): error:  #18: expected a ")"
+      return result;
+User\Src\finger.c(291): warning:  #940-D: missing return statement at end of non-void function "Finger_AddNew" 
+  }
+User\Src\finger.c: 1 warning, 16 errors
+compiling main.c...
+".\Objects\STM32F10x.axf" - 16 Error(s), 1 Warning(s).
+Target not created.
+Build Time Elapsed:  00:00:01

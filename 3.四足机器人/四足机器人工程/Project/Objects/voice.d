@@ -1,0 +1,33 @@
+.\objects\voice.o: ..\User\Src\voice.c
+.\objects\voice.o: ..\User\Inc\voice.h
+.\objects\voice.o: ..\Cmsis\stm32f10x.h
+.\objects\voice.o: ..\Cmsis\core_cm3.h
+.\objects\voice.o: D:\Program Files(x86)\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\voice.o: ..\Cmsis\system_stm32f10x.h
+.\objects\voice.o: ..\Cmsis\stm32f10x_conf.h
+.\objects\voice.o: ..\Libraries\inc\stm32f10x_adc.h
+.\objects\voice.o: ..\Cmsis\stm32f10x.h
+.\objects\voice.o: ..\Libraries\inc\stm32f10x_bkp.h
+.\objects\voice.o: ..\Libraries\inc\stm32f10x_can.h
+.\objects\voice.o: ..\Libraries\inc\stm32f10x_cec.h
+.\objects\voice.o: ..\Libraries\inc\stm32f10x_crc.h
+.\objects\voice.o: ..\Libraries\inc\stm32f10x_dac.h
+.\objects\voice.o: ..\Libraries\inc\stm32f10x_dbgmcu.h
+.\objects\voice.o: ..\Libraries\inc\stm32f10x_dma.h
+.\objects\voice.o: ..\Libraries\inc\stm32f10x_exti.h
+.\objects\voice.o: ..\Libraries\inc\stm32f10x_flash.h
+.\objects\voice.o: ..\Libraries\inc\stm32f10x_fsmc.h
+.\objects\voice.o: ..\Libraries\inc\stm32f10x_gpio.h
+.\objects\voice.o: ..\Libraries\inc\stm32f10x_i2c.h
+.\objects\voice.o: ..\Libraries\inc\stm32f10x_iwdg.h
+.\objects\voice.o: ..\Libraries\inc\stm32f10x_pwr.h
+.\objects\voice.o: ..\Libraries\inc\stm32f10x_rcc.h
+.\objects\voice.o: ..\Libraries\inc\stm32f10x_rtc.h
+.\objects\voice.o: ..\Libraries\inc\stm32f10x_sdio.h
+.\objects\voice.o: ..\Libraries\inc\stm32f10x_spi.h
+.\objects\voice.o: ..\Libraries\inc\stm32f10x_tim.h
+.\objects\voice.o: ..\Libraries\inc\stm32f10x_usart.h
+.\objects\voice.o: ..\Libraries\inc\stm32f10x_wwdg.h
+.\objects\voice.o: ..\Libraries\inc\misc.h
+.\objects\voice.o: D:\Program Files(x86)\Keil5\ARM\ARMCC\Bin\..\include\stdio.h
+.\objects\voice.o: D:\Program Files(x86)\Keil5\ARM\ARMCC\Bin\..\include\string.h

@@ -1,0 +1,141 @@
+Dependencies for Project 'STM32_Project', Target 'STM32_Project': (DO NOT MODIFY !)
+F (.\Cmsis\system_stm32f4xx.c)(0x6A97D907)(-c --cpu Cortex-M4.fp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I .\Cmsis\Include -I .\User\inc-I.\RTE\_STM32_Project-ID:\KEIL5\ARM\PACK\Keil\STM32F4xx_DFP\2.7.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include-ID:\KEIL5\ARM\CMSIS\Include-D__UVISION_VERSION="525" -DSTM32F407xx -DSTM32F40_41xxx-o .\objects\system_stm32f4xx.o --omf_browse .\objects\system_stm32f4xx.crf --depend .\objects\system_stm32f4xx.d)
+I (.\Cmsis\Include\stm32f4xx.h)(0x6A97D906)
+I (.\Cmsis\Include\core_cm4.h)(0x6A97D904)
+I (D:\KEIL5\ARM\ARMCC\include\stdint.h)(0x599ECD2E)
+I (.\Cmsis\Include\core_cmInstr.h)(0x6A97D905)
+I (.\Cmsis\Include\core_cmFunc.h)(0x6A97D905)
+I (.\Cmsis\Include\core_cm4_simd.h)(0x6A97D904)
+I (.\Cmsis\Include\system_stm32f4xx.h)(0x6A97D906)
+F (.\Cmsis\startup_stm32f40_41xxx.s)(0x6A97D906)(--cpu Cortex-M4.fp -g --apcs=interwork --pd "__MICROLIB SETA 1"-I.\RTE\_STM32_Project-ID:\KEIL5\ARM\PACK\Keil\STM32F4xx_DFP\2.7.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include-ID:\KEIL5\ARM\CMSIS\Include--pd "__UVISION_VERSION SETA 525" --pd "STM32F407xx SETA 1"--list .\listings\startup_stm32f40_41xxx.lst --xref -o .\objects\startup_stm32f40_41xxx.o --depend .\objects\startup_stm32f40_41xxx.d)
+F (.\User\src\main.c)(0x6A9D3945)(-c --cpu Cortex-M4.fp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I .\Cmsis\Include -I .\User\inc-I.\RTE\_STM32_Project-ID:\KEIL5\ARM\PACK\Keil\STM32F4xx_DFP\2.7.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include-ID:\KEIL5\ARM\CMSIS\Include-D__UVISION_VERSION="525" -DSTM32F407xx -DSTM32F40_41xxx-o .\objects\main.o --omf_browse .\objects\main.crf --depend .\objects\main.d)
+I (.\Cmsis\Include\stm32f4xx.h)(0x6A97D906)
+I (.\Cmsis\Include\core_cm4.h)(0x6A97D904)
+I (D:\KEIL5\ARM\ARMCC\include\stdint.h)(0x599ECD2E)
+I (.\Cmsis\Include\core_cmInstr.h)(0x6A97D905)
+I (.\Cmsis\Include\core_cmFunc.h)(0x6A97D905)
+I (.\Cmsis\Include\core_cm4_simd.h)(0x6A97D904)
+I (.\Cmsis\Include\system_stm32f4xx.h)(0x6A97D906)
+I (.\User\inc\usart.h)(0x6A97D911)
+I (.\User\inc\gpio.h)(0x6A97D911)
+I (D:\KEIL5\ARM\ARMCC\include\stdio.h)(0x599ECD2C)
+I (.\User\inc\485.h)(0x6A97D911)
+I (.\User\inc\time.h)(0x6A9D36B6)
+I (.\User\inc\lcd.h)(0x6A94F5ED)
+I (.\User\inc\ili9341.h)(0x6A94F5EE)
+I (.\User\inc\modbus.h)(0x6A980C26)
+I (.\User\inc\ib.h)(0x6A9D34DC)
+I (D:\KEIL5\ARM\ARMCC\include\string.h)(0x599ECD2C)
+F (.\User\src\usart.c)(0x6A97D913)(-c --cpu Cortex-M4.fp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I .\Cmsis\Include -I .\User\inc-I.\RTE\_STM32_Project-ID:\KEIL5\ARM\PACK\Keil\STM32F4xx_DFP\2.7.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include-ID:\KEIL5\ARM\CMSIS\Include-D__UVISION_VERSION="525" -DSTM32F407xx -DSTM32F40_41xxx-o .\objects\usart.o --omf_browse .\objects\usart.crf --depend .\objects\usart.d)
+I (.\User\inc\usart.h)(0x6A97D911)
+I (.\Cmsis\Include\stm32f4xx.h)(0x6A97D906)
+I (.\Cmsis\Include\core_cm4.h)(0x6A97D904)
+I (D:\KEIL5\ARM\ARMCC\include\stdint.h)(0x599ECD2E)
+I (.\Cmsis\Include\core_cmInstr.h)(0x6A97D905)
+I (.\Cmsis\Include\core_cmFunc.h)(0x6A97D905)
+I (.\Cmsis\Include\core_cm4_simd.h)(0x6A97D904)
+I (.\Cmsis\Include\system_stm32f4xx.h)(0x6A97D906)
+I (D:\KEIL5\ARM\ARMCC\include\stdio.h)(0x599ECD2C)
+F (.\User\src\gpio.c)(0x6A97D912)(-c --cpu Cortex-M4.fp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I .\Cmsis\Include -I .\User\inc-I.\RTE\_STM32_Project-ID:\KEIL5\ARM\PACK\Keil\STM32F4xx_DFP\2.7.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include-ID:\KEIL5\ARM\CMSIS\Include-D__UVISION_VERSION="525" -DSTM32F407xx -DSTM32F40_41xxx-o .\objects\gpio.o --omf_browse .\objects\gpio.crf --depend .\objects\gpio.d)
+I (.\User\inc\gpio.h)(0x6A97D911)
+I (.\Cmsis\Include\stm32f4xx.h)(0x6A97D906)
+I (.\Cmsis\Include\core_cm4.h)(0x6A97D904)
+I (D:\KEIL5\ARM\ARMCC\include\stdint.h)(0x599ECD2E)
+I (.\Cmsis\Include\core_cmInstr.h)(0x6A97D905)
+I (.\Cmsis\Include\core_cmFunc.h)(0x6A97D905)
+I (.\Cmsis\Include\core_cm4_simd.h)(0x6A97D904)
+I (.\Cmsis\Include\system_stm32f4xx.h)(0x6A97D906)
+F (.\User\src\485.c)(0x6A97D912)(-c --cpu Cortex-M4.fp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I .\Cmsis\Include -I .\User\inc-I.\RTE\_STM32_Project-ID:\KEIL5\ARM\PACK\Keil\STM32F4xx_DFP\2.7.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include-ID:\KEIL5\ARM\CMSIS\Include-D__UVISION_VERSION="525" -DSTM32F407xx -DSTM32F40_41xxx-o .\objects\485.o --omf_browse .\objects\485.crf --depend .\objects\485.d)
+I (.\User\inc\485.h)(0x6A97D911)
+I (.\Cmsis\Include\stm32f4xx.h)(0x6A97D906)
+I (.\Cmsis\Include\core_cm4.h)(0x6A97D904)
+I (D:\KEIL5\ARM\ARMCC\include\stdint.h)(0x599ECD2E)
+I (.\Cmsis\Include\core_cmInstr.h)(0x6A97D905)
+I (.\Cmsis\Include\core_cmFunc.h)(0x6A97D905)
+I (.\Cmsis\Include\core_cm4_simd.h)(0x6A97D904)
+I (.\Cmsis\Include\system_stm32f4xx.h)(0x6A97D906)
+I (.\User\inc\modbus.h)(0x6A980C26)
+I (D:\KEIL5\ARM\ARMCC\include\stdio.h)(0x599ECD2C)
+F (.\User\src\modbus.c)(0x6A9D3364)(-c --cpu Cortex-M4.fp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I .\Cmsis\Include -I .\User\inc-I.\RTE\_STM32_Project-ID:\KEIL5\ARM\PACK\Keil\STM32F4xx_DFP\2.7.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include-ID:\KEIL5\ARM\CMSIS\Include-D__UVISION_VERSION="525" -DSTM32F407xx -DSTM32F40_41xxx-o .\objects\modbus.o --omf_browse .\objects\modbus.crf --depend .\objects\modbus.d)
+I (.\User\inc\modbus.h)(0x6A980C26)
+I (.\Cmsis\Include\stm32f4xx.h)(0x6A97D906)
+I (.\Cmsis\Include\core_cm4.h)(0x6A97D904)
+I (D:\KEIL5\ARM\ARMCC\include\stdint.h)(0x599ECD2E)
+I (.\Cmsis\Include\core_cmInstr.h)(0x6A97D905)
+I (.\Cmsis\Include\core_cmFunc.h)(0x6A97D905)
+I (.\Cmsis\Include\core_cm4_simd.h)(0x6A97D904)
+I (.\Cmsis\Include\system_stm32f4xx.h)(0x6A97D906)
+I (.\User\inc\485.h)(0x6A97D911)
+I (.\User\inc\time.h)(0x6A9D36B6)
+I (.\User\inc\lcd.h)(0x6A94F5ED)
+I (.\User\inc\ili9341.h)(0x6A94F5EE)
+I (D:\KEIL5\ARM\ARMCC\include\stdio.h)(0x599ECD2C)
+F (.\User\src\time.c)(0x6A9D37D8)(-c --cpu Cortex-M4.fp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I .\Cmsis\Include -I .\User\inc-I.\RTE\_STM32_Project-ID:\KEIL5\ARM\PACK\Keil\STM32F4xx_DFP\2.7.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include-ID:\KEIL5\ARM\CMSIS\Include-D__UVISION_VERSION="525" -DSTM32F407xx -DSTM32F40_41xxx-o .\objects\time.o --omf_browse .\objects\time.crf --depend .\objects\time.d)
+I (.\User\inc\time.h)(0x6A9D36B6)
+I (.\Cmsis\Include\stm32f4xx.h)(0x6A97D906)
+I (.\Cmsis\Include\core_cm4.h)(0x6A97D904)
+I (D:\KEIL5\ARM\ARMCC\include\stdint.h)(0x599ECD2E)
+I (.\Cmsis\Include\core_cmInstr.h)(0x6A97D905)
+I (.\Cmsis\Include\core_cmFunc.h)(0x6A97D905)
+I (.\Cmsis\Include\core_cm4_simd.h)(0x6A97D904)
+I (.\Cmsis\Include\system_stm32f4xx.h)(0x6A97D906)
+I (.\User\inc\lcd.h)(0x6A94F5ED)
+I (.\User\inc\ili9341.h)(0x6A94F5EE)
+I (.\User\inc\485.h)(0x6A97D911)
+I (.\User\inc\modbus.h)(0x6A980C26)
+F (.\User\src\touch.c)(0x6A9A7CB7)(-c --cpu Cortex-M4.fp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I .\Cmsis\Include -I .\User\inc-I.\RTE\_STM32_Project-ID:\KEIL5\ARM\PACK\Keil\STM32F4xx_DFP\2.7.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include-ID:\KEIL5\ARM\CMSIS\Include-D__UVISION_VERSION="525" -DSTM32F407xx -DSTM32F40_41xxx-o .\objects\touch.o --omf_browse .\objects\touch.crf --depend .\objects\touch.d)
+I (.\User\inc\touch.h)(0x6A9A7CB7)
+I (.\Cmsis\Include\stm32f4xx.h)(0x6A97D906)
+I (.\Cmsis\Include\core_cm4.h)(0x6A97D904)
+I (D:\KEIL5\ARM\ARMCC\include\stdint.h)(0x599ECD2E)
+I (.\Cmsis\Include\core_cmInstr.h)(0x6A97D905)
+I (.\Cmsis\Include\core_cmFunc.h)(0x6A97D905)
+I (.\Cmsis\Include\core_cm4_simd.h)(0x6A97D904)
+I (.\Cmsis\Include\system_stm32f4xx.h)(0x6A97D906)
+I (.\User\inc\lcd.h)(0x6A94F5ED)
+I (.\User\inc\ili9341.h)(0x6A94F5EE)
+I (.\User\inc\time.h)(0x6A9D36B6)
+I (D:\KEIL5\ARM\ARMCC\include\string.h)(0x599ECD2C)
+I (.\User\inc\usart.h)(0x6A97D911)
+F (.\User\src\lcd.c)(0x6A94F595)(-c --cpu Cortex-M4.fp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I .\Cmsis\Include -I .\User\inc-I.\RTE\_STM32_Project-ID:\KEIL5\ARM\PACK\Keil\STM32F4xx_DFP\2.7.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include-ID:\KEIL5\ARM\CMSIS\Include-D__UVISION_VERSION="525" -DSTM32F407xx -DSTM32F40_41xxx-o .\objects\lcd.o --omf_browse .\objects\lcd.crf --depend .\objects\lcd.d)
+I (.\User\inc\lcd.h)(0x6A94F5ED)
+I (.\User\inc\ili9341.h)(0x6A94F5EE)
+I (.\Cmsis\Include\stm32f4xx.h)(0x6A97D906)
+I (.\Cmsis\Include\core_cm4.h)(0x6A97D904)
+I (D:\KEIL5\ARM\ARMCC\include\stdint.h)(0x599ECD2E)
+I (.\Cmsis\Include\core_cmInstr.h)(0x6A97D905)
+I (.\Cmsis\Include\core_cmFunc.h)(0x6A97D905)
+I (.\Cmsis\Include\core_cm4_simd.h)(0x6A97D904)
+I (.\Cmsis\Include\system_stm32f4xx.h)(0x6A97D906)
+I (.\User\inc\font.h)(0x6A94F5ED)
+I (D:\KEIL5\ARM\ARMCC\include\string.h)(0x599ECD2C)
+I (.\User\inc\dzk.h)(0x6A9D3A5C)
+F (.\User\src\ILI9341.c)(0x6A9A7CDD)(-c --cpu Cortex-M4.fp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I .\Cmsis\Include -I .\User\inc-I.\RTE\_STM32_Project-ID:\KEIL5\ARM\PACK\Keil\STM32F4xx_DFP\2.7.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include-ID:\KEIL5\ARM\CMSIS\Include-D__UVISION_VERSION="525" -DSTM32F407xx -DSTM32F40_41xxx-o .\objects\ili9341.o --omf_browse .\objects\ili9341.crf --depend .\objects\ili9341.d)
+I (.\User\inc\ILI9341.h)(0x6A94F5EE)
+I (.\Cmsis\Include\stm32f4xx.h)(0x6A97D906)
+I (.\Cmsis\Include\core_cm4.h)(0x6A97D904)
+I (D:\KEIL5\ARM\ARMCC\include\stdint.h)(0x599ECD2E)
+I (.\Cmsis\Include\core_cmInstr.h)(0x6A97D905)
+I (.\Cmsis\Include\core_cmFunc.h)(0x6A97D905)
+I (.\Cmsis\Include\core_cm4_simd.h)(0x6A97D904)
+I (.\Cmsis\Include\system_stm32f4xx.h)(0x6A97D906)
+I (.\User\inc\time.h)(0x6A9D36B6)
+I (.\User\inc\lcd.h)(0x6A94F5ED)
+I (D:\KEIL5\ARM\ARMCC\include\stdio.h)(0x599ECD2C)
+F (.\User\src\ib.c)(0x6A9D3ADE)(-c --cpu Cortex-M4.fp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I .\Cmsis\Include -I .\User\inc-I.\RTE\_STM32_Project-ID:\KEIL5\ARM\PACK\Keil\STM32F4xx_DFP\2.7.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include-ID:\KEIL5\ARM\CMSIS\Include-D__UVISION_VERSION="525" -DSTM32F407xx -DSTM32F40_41xxx-o .\objects\ib.o --omf_browse .\objects\ib.crf --depend .\objects\ib.d)
+I (.\User\inc\ib.h)(0x6A9D34DC)
+I (.\Cmsis\Include\stm32f4xx.h)(0x6A97D906)
+I (.\Cmsis\Include\core_cm4.h)(0x6A97D904)
+I (D:\KEIL5\ARM\ARMCC\include\stdint.h)(0x599ECD2E)
+I (.\Cmsis\Include\core_cmInstr.h)(0x6A97D905)
+I (.\Cmsis\Include\core_cmFunc.h)(0x6A97D905)
+I (.\Cmsis\Include\core_cm4_simd.h)(0x6A97D904)
+I (.\Cmsis\Include\system_stm32f4xx.h)(0x6A97D906)
+I (.\User\inc\modbus.h)(0x6A980C26)
+I (.\User\inc\485.h)(0x6A97D911)
+I (D:\KEIL5\ARM\ARMCC\include\stdio.h)(0x599ECD2C)
+I (.\User\inc\usart.h)(0x6A97D911)
+I (.\User\inc\gpio.h)(0x6A97D911)
+I (.\User\inc\lcd.h)(0x6A94F5ED)
+I (.\User\inc\ili9341.h)(0x6A94F5EE)
+I (D:\KEIL5\ARM\ARMCC\include\string.h)(0x599ECD2C)

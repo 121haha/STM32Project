@@ -1,0 +1,17 @@
+.\objects\ib.o: User\src\ib.c
+.\objects\ib.o: .\User\inc\ib.h
+.\objects\ib.o: .\Cmsis\Include\stm32f4xx.h
+.\objects\ib.o: .\Cmsis\Include\core_cm4.h
+.\objects\ib.o: D:\KEIL5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\ib.o: .\Cmsis\Include\core_cmInstr.h
+.\objects\ib.o: .\Cmsis\Include\core_cmFunc.h
+.\objects\ib.o: .\Cmsis\Include\core_cm4_simd.h
+.\objects\ib.o: .\Cmsis\Include\system_stm32f4xx.h
+.\objects\ib.o: .\User\inc\modbus.h
+.\objects\ib.o: .\User\inc\485.h
+.\objects\ib.o: D:\KEIL5\ARM\ARMCC\Bin\..\include\stdio.h
+.\objects\ib.o: .\User\inc\usart.h
+.\objects\ib.o: .\User\inc\gpio.h
+.\objects\ib.o: .\User\inc\lcd.h
+.\objects\ib.o: .\User\inc\ili9341.h
+.\objects\ib.o: D:\KEIL5\ARM\ARMCC\Bin\..\include\string.h

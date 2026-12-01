@@ -1,0 +1,9 @@
+.\objects\gpio.o: User\src\gpio.c
+.\objects\gpio.o: .\User\inc\gpio.h
+.\objects\gpio.o: .\Cmsis\Include\stm32f4xx.h
+.\objects\gpio.o: .\Cmsis\Include\core_cm4.h
+.\objects\gpio.o: D:\KEIL5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\gpio.o: .\Cmsis\Include\core_cmInstr.h
+.\objects\gpio.o: .\Cmsis\Include\core_cmFunc.h
+.\objects\gpio.o: .\Cmsis\Include\core_cm4_simd.h
+.\objects\gpio.o: .\Cmsis\Include\system_stm32f4xx.h

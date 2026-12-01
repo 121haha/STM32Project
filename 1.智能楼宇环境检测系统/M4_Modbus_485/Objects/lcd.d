@@ -1,0 +1,13 @@
+.\objects\lcd.o: User\src\lcd.c
+.\objects\lcd.o: .\User\inc\lcd.h
+.\objects\lcd.o: .\User\inc\ili9341.h
+.\objects\lcd.o: .\Cmsis\Include\stm32f4xx.h
+.\objects\lcd.o: .\Cmsis\Include\core_cm4.h
+.\objects\lcd.o: D:\KEIL5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\lcd.o: .\Cmsis\Include\core_cmInstr.h
+.\objects\lcd.o: .\Cmsis\Include\core_cmFunc.h
+.\objects\lcd.o: .\Cmsis\Include\core_cm4_simd.h
+.\objects\lcd.o: .\Cmsis\Include\system_stm32f4xx.h
+.\objects\lcd.o: .\User\inc\font.h
+.\objects\lcd.o: D:\KEIL5\ARM\ARMCC\Bin\..\include\string.h
+.\objects\lcd.o: .\User\inc\dzk.h

@@ -1,0 +1,10 @@
+.\objects\usart.o: User\src\usart.c
+.\objects\usart.o: .\User\inc\usart.h
+.\objects\usart.o: .\Cmsis\Include\stm32f4xx.h
+.\objects\usart.o: .\Cmsis\Include\core_cm4.h
+.\objects\usart.o: D:\KEIL5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\usart.o: .\Cmsis\Include\core_cmInstr.h
+.\objects\usart.o: .\Cmsis\Include\core_cmFunc.h
+.\objects\usart.o: .\Cmsis\Include\core_cm4_simd.h
+.\objects\usart.o: .\Cmsis\Include\system_stm32f4xx.h
+.\objects\usart.o: D:\KEIL5\ARM\ARMCC\Bin\..\include\stdio.h

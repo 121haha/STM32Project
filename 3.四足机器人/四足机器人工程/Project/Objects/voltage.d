@@ -1,0 +1,33 @@
+.\objects\voltage.o: ..\User\Src\voltage.c
+.\objects\voltage.o: ..\User\Inc\voltage.h
+.\objects\voltage.o: ..\Cmsis\stm32f10x.h
+.\objects\voltage.o: ..\Cmsis\core_cm3.h
+.\objects\voltage.o: D:\Program Files(x86)\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\voltage.o: ..\Cmsis\system_stm32f10x.h
+.\objects\voltage.o: ..\Cmsis\stm32f10x_conf.h
+.\objects\voltage.o: ..\Libraries\inc\stm32f10x_adc.h
+.\objects\voltage.o: ..\Cmsis\stm32f10x.h
+.\objects\voltage.o: ..\Libraries\inc\stm32f10x_bkp.h
+.\objects\voltage.o: ..\Libraries\inc\stm32f10x_can.h
+.\objects\voltage.o: ..\Libraries\inc\stm32f10x_cec.h
+.\objects\voltage.o: ..\Libraries\inc\stm32f10x_crc.h
+.\objects\voltage.o: ..\Libraries\inc\stm32f10x_dac.h
+.\objects\voltage.o: ..\Libraries\inc\stm32f10x_dbgmcu.h
+.\objects\voltage.o: ..\Libraries\inc\stm32f10x_dma.h
+.\objects\voltage.o: ..\Libraries\inc\stm32f10x_exti.h
+.\objects\voltage.o: ..\Libraries\inc\stm32f10x_flash.h
+.\objects\voltage.o: ..\Libraries\inc\stm32f10x_fsmc.h
+.\objects\voltage.o: ..\Libraries\inc\stm32f10x_gpio.h
+.\objects\voltage.o: ..\Libraries\inc\stm32f10x_i2c.h
+.\objects\voltage.o: ..\Libraries\inc\stm32f10x_iwdg.h
+.\objects\voltage.o: ..\Libraries\inc\stm32f10x_pwr.h
+.\objects\voltage.o: ..\Libraries\inc\stm32f10x_rcc.h
+.\objects\voltage.o: ..\Libraries\inc\stm32f10x_rtc.h
+.\objects\voltage.o: ..\Libraries\inc\stm32f10x_sdio.h
+.\objects\voltage.o: ..\Libraries\inc\stm32f10x_spi.h
+.\objects\voltage.o: ..\Libraries\inc\stm32f10x_tim.h
+.\objects\voltage.o: ..\Libraries\inc\stm32f10x_usart.h
+.\objects\voltage.o: ..\Libraries\inc\stm32f10x_wwdg.h
+.\objects\voltage.o: ..\Libraries\inc\misc.h
+.\objects\voltage.o: D:\Program Files(x86)\Keil5\ARM\ARMCC\Bin\..\include\stdio.h
+.\objects\voltage.o: ..\User\Inc\arm_power.h
